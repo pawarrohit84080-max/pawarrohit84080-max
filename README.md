@@ -80,7 +80,7 @@ I'm interested in using data and machine learning to solve real-world problems a
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://www.linkedin.com/in/rohit-pawar75)
+🔗 [LinkedIn](https://www.linkedin.com/in/rohit-pawar75/)
 
 ---
 
